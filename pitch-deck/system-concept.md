@@ -12,7 +12,7 @@ in one place.
 
 ## Dashboard
 
-![Sketch of the classroom dashboard](./img/dashboard.jpg)
+![Sketch of the classroom dashboard](./img/dashboard.png)
 
 The dashboard will be the main page of the website.
 
@@ -28,7 +28,7 @@ or the assignments page.
 
 ## Students and Attendance Page
 
-![Sketch of the student and attendance list](./img/attendance.jpg)
+![Sketch of the student and attendance list](./img/attendance.png)
 
 This page will provide an overview of all students in
 the selected classroom.
@@ -45,7 +45,7 @@ to the dashboard using the navigation menu.
 
 ## Assignments Page
 
-![Sketch of the assignments page](./img/assignments.jpg)
+![Sketch of the assignments page](./img/assignments.png)
 
 This page will provide a list of classroom assignments.
 
